@@ -1,0 +1,13 @@
+{
+  "name": "e2e-container-stop-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "e2e run"
+  },
+  "dependencies": {
+    "@e2e-dev/web": "0.17.2",
+    "e2e": "0.26.1"
+  }
+}
